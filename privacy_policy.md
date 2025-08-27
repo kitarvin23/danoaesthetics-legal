@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** August 8, 2025
-**Last Updated:** August 8, 2025
+**Last Updated:** January 27, 2025
 
 ## 1.1 Developer Information
 
@@ -46,6 +46,13 @@ We collect information you voluntarily provide, including:
 - Payment information (processed by third-party providers)
 - Cancellation and rescheduling history
 
+**Administrative and System Information:**
+- Language preferences for app localization
+- Email change history and verification records
+- Account provider information (Google, Email/Password)
+- Rewards and loyalty program participation data
+- Visit history and treatment roadmap information
+
 ### 2.2 Information Automatically Collected
 We automatically collect certain information when you use our App:
 
@@ -60,6 +67,13 @@ We automatically collect certain information when you use our App:
 - Time spent in the App
 - Click patterns and navigation paths
 - Error logs and crash reports
+
+**System and Security Information:**
+- Authentication state and session management data
+- Account security events and login attempts
+- System logs for troubleshooting and security purposes
+- Real-time monitoring data for account security
+- Notification delivery status and preferences
 
 ### 2.3 Information from Third Parties
 We may receive information from:
@@ -84,6 +98,11 @@ We use your information to:
 - Maintain your medical records
 - Provide customer support
 - Send appointment reminders and confirmations
+- Manage loyalty rewards and visit tracking
+- Provide real-time account security monitoring
+- Send localized communications in your preferred language
+- Maintain system logs for security and troubleshooting
+- Process email verification for account changes
 
 ### 3.2 Secondary Purposes
 We may also use your information to:
@@ -100,6 +119,15 @@ For medical and treatment purposes, we use your information to:
 - Ensure continuity of care
 - Maintain medical records as required by law
 - Communicate with healthcare providers
+
+### 3.4 Administrative Purposes
+For administrative and operational purposes, we use your information to:
+- Manage user accounts and administrative privileges
+- Process account modifications requested by authorized personnel
+- Monitor and prevent unauthorized access or suspicious activity
+- Maintain audit trails for compliance and security purposes
+- Send administrative notifications to relevant staff members
+- Manage user access restrictions when necessary for safety or policy violations
 
 ## 4. Legal Basis for Processing (GDPR)
 
@@ -119,10 +147,11 @@ We do not sell, rent, or trade your personal information to third parties for ma
 We share information with trusted service providers who assist us:
 
 **Technology Providers:**
-- Google Firebase (data storage, authentication, analytics)
+- Google Firebase (data storage, authentication, analytics, cloud functions)
+- Gmail/Google Workspace (automated email notifications)
 - Cloud hosting providers
-- Email service providers
-- Push notification services
+- Local notification services (device-based reminders)
+- Real-time monitoring and security services
 
 **Medical and Administrative:**
 - Healthcare professionals providing your treatment
@@ -138,6 +167,17 @@ We may disclose information when required by law:
 
 ### 5.4 Business Transfers
 In the event of a merger, acquisition, or sale, your information may be transferred to the new entity, subject to the same privacy protections.
+
+### 5.5 Administrative Access
+Authorized administrative personnel may access your information to:
+- Provide customer support and resolve account issues
+- Process account modifications or corrections
+- Investigate security incidents or policy violations
+- Manage booking changes or cancellations
+- Administer loyalty programs and rewards
+- Ensure compliance with medical and legal requirements
+
+All administrative access is logged and monitored for security purposes.
 
 ## 6. Data Security
 
@@ -167,6 +207,8 @@ We retain your information for as long as:
 - Needed to provide services
 - Required by law or regulation
 - Necessary for legitimate business purposes
+- Required for security monitoring and fraud prevention
+- Needed to maintain audit trails and compliance records
 
 ### 7.2 Medical Records
 Medical information is retained according to:
@@ -193,9 +235,10 @@ You have the right to:
 ### 8.2 Communication Preferences
 You can control:
 - Marketing email subscriptions
-- Push notification settings
-- SMS/text message preferences
+- Local notification settings for appointment reminders
+- Administrative notification preferences
 - Language and localization settings
+- Email verification preferences for account changes
 
 ### 8.3 GDPR Rights (EU Users)
 If you're in the EU, you also have rights to:
@@ -257,6 +300,16 @@ You can control tracking through:
 - App permissions
 - Opt-out mechanisms where available
 
+### 11.4 Local Device Storage
+We store certain information locally on your device:
+- Authentication tokens and session data
+- Language and preference settings
+- Scheduled notification data
+- Cached user interface elements
+- Temporary verification codes
+
+This local storage can be cleared by uninstalling the app or clearing app data through your device settings.
+
 ## 12. Updates to This Privacy Policy
 
 ### 12.1 Policy Changes
@@ -314,4 +367,4 @@ This Privacy Policy is designed to comply with:
 
 ---
 
-*This Privacy Policy is effective as of the date first written above and was last updated on August 8, 2025.*
+*This Privacy Policy is effective as of the date first written above and was last updated on January 27, 2025.*

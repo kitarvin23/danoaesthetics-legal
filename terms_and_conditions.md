@@ -1,7 +1,7 @@
 # Terms and Conditions
 
 **Effective Date:** August 8, 2025
-**Last Updated:** August 8, 2025
+**Last Updated:** January 27, 2025
 
 ## 1.1 App Development and Publishing
 
@@ -50,6 +50,9 @@ You may use the App to:
 - Book legitimate appointments for yourself
 - Communicate with our staff regarding your treatments
 - Access your appointment history and medical records
+- Participate in loyalty and rewards programs
+- Manage your notification preferences
+- Update your account information with proper verification
 
 ### 4.2 Prohibited Uses
 You may not:
@@ -80,6 +83,13 @@ You may not:
 - Prices are subject to change without notice
 - All fees are non-refundable unless required by law
 
+### 5.4 Loyalty and Rewards Program
+- Participation in rewards programs is voluntary
+- Reward points and visit tracking are subject to verification
+- Rewards may be modified or discontinued at our discretion
+- Fraudulent activity may result in forfeiture of rewards
+- Rewards have no cash value and are non-transferable
+
 ## 6. Medical Information and Photography
 
 ### 6.1 Medical Questionnaires
@@ -105,6 +115,16 @@ You may not:
 - You grant us a license to use your content for service provision
 - You represent that you have the right to submit any content
 
+### 7.3 Administrative Actions
+We reserve the right to:
+- Modify or update your account information for accuracy
+- Temporarily or permanently restrict account access
+- Process account changes requested through proper verification
+- Monitor account activity for security and compliance purposes
+- Take corrective actions to maintain service integrity
+
+All administrative actions are logged and subject to our privacy policy.
+
 ## 8. Privacy and Data Protection
 
 Your privacy is important to us. Our collection, use, and protection of your personal information is governed by our Privacy Policy, which is incorporated into these Terms by reference.
@@ -113,10 +133,11 @@ Your privacy is important to us. Our collection, use, and protection of your per
 
 ### 9.1 Integration Services
 Our App integrates with third-party services including:
-- Google Services (Authentication, Analytics)
-- Apple Services (Sign-In)
-- Facebook Authentication
-- Firebase (Google Cloud Platform)
+- Google Services (Authentication, Analytics, Cloud Functions, Gmail)
+- Apple Services (Sign-In, Local Notifications)
+- Firebase (Google Cloud Platform, Real-time Database, Cloud Functions)
+- Local device notification systems
+- Email verification and delivery services
 
 ### 9.2 Third-Party Responsibility
 - We are not responsible for third-party service availability or performance
@@ -163,6 +184,16 @@ We may terminate your account if you:
 - Provide false information
 - Engage in fraudulent activity
 - Abuse our services or staff
+
+### 12.3 Account Security Monitoring
+We implement real-time monitoring to:
+- Detect unauthorized access attempts
+- Automatically log out compromised accounts
+- Monitor for suspicious activity patterns
+- Enforce account restrictions when necessary
+- Maintain audit trails for security purposes
+
+This monitoring is essential for protecting your account and personal information.
 
 ## 13. Governing Law and Disputes
 
@@ -214,4 +245,4 @@ Developer: Arvin Kit Gallego
 
 ---
 
-*These Terms and Conditions are effective as of the date first written above and were last updated on August 8, 2025.*
+*These Terms and Conditions are effective as of the date first written above and were last updated on January 27, 2025.*
