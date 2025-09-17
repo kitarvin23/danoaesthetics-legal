@@ -131,18 +131,116 @@ Your privacy is important to us. Our collection, use, and protection of your per
 
 ## 9. Third-Party Services
 
-### 9.1 Integration Services
-Our App integrates with third-party services including:
-- Google Services (Authentication, Analytics, Cloud Functions, Gmail)
-- Apple Services (Sign-In, Local Notifications)
-- Firebase (Google Cloud Platform, Real-time Database, Cloud Functions)
-- Local device notification systems
-- Email verification and delivery services
+### 9.1 Third-Party Services Integration
+Our App integrates with the following third-party services, each governed by their respective terms and privacy policies:
 
-### 9.2 Third-Party Responsibility
-- We are not responsible for third-party service availability or performance
-- Third-party services have their own terms and privacy policies
-- You use third-party services at your own risk
+**Authentication Services:**
+- Google Services (Sign-In, Firebase Authentication, Cloud Functions, Gmail API)
+- Apple Services (Sign-In with Apple, Apple ID authentication)
+- Firebase Authentication (Google Cloud Platform)
+
+**Data Storage and Cloud Services:**
+- Google Firebase (Firestore Database, Cloud Functions, Custom Logging)
+- Google Cloud Platform (data hosting, processing, and storage)
+- Gmail API (automated email notifications and communications)
+- Cloud hosting and content delivery networks
+
+**Device and System Services:**
+- Local device notification systems (iOS/Android native notifications)
+- Device information collection services (hardware specs, OS version)
+- Network connectivity monitoring services
+- Local device storage (secure storage, preferences, caching)
+- WebView services for displaying web content within the app
+
+**System Monitoring:**
+- Custom app logging and error tracking systems (stored in Firestore)
+- Performance monitoring and crash detection services
+- Real-time system health monitoring and security alerting
+
+**Communication Services:**
+- Email verification and delivery services
+- Automated notification systems (booking confirmations, reminders)
+- Push notification delivery systems
+
+**Content and Media Services:**
+- Image caching and optimization services
+- Content delivery networks for app assets
+- Media processing and compression services
+- Font and icon delivery services (Google Fonts)
+
+### 9.2 Third-Party Service Dependencies
+**Service Availability:**
+- Core app functionality depends on Firebase and Google Cloud services
+- Authentication requires active Google or Apple service availability
+- Notification delivery depends on device-specific notification systems
+- Offline functionality may be limited when third-party services are unavailable
+- Real-time features require active internet connection and service availability
+
+**Data Processing Locations:**
+- Your data may be processed in various countries where our service providers operate
+- Google/Firebase services may process data in the United States and other countries
+- Apple services process data according to Apple's global infrastructure
+- All international transfers comply with applicable data protection laws and frameworks
+
+**Service Updates and Changes:**
+- Third-party services may update their terms, privacy policies, or functionality
+- We will notify users of material changes that affect core app functionality
+- Continued use of the app constitutes acceptance of updated third-party terms
+- Some service changes may require app updates or user action
+
+### 9.3 Third-Party Responsibility and Limitations
+- We are not responsible for third-party service availability, performance, or downtime
+- Third-party services have their own terms and privacy policies that govern your use
+- You use third-party services at your own risk and subject to their respective terms
+- We cannot guarantee the security or privacy practices of third-party services
+- Service interruptions by third parties may affect app functionality temporarily
+
+### 9.4 Device Permissions and Access
+**Required Device Permissions:**
+Our App requires certain device permissions to function properly:
+
+**Notification Permissions:**
+- Local notification scheduling for appointment reminders
+- Push notification delivery for important updates
+- Notification permission management and status tracking
+- Background notification processing for timely delivery
+
+**Storage Permissions:**
+- Local data storage for app preferences and settings
+- Secure storage for authentication tokens and session data
+- Temporary file storage for app functionality and caching
+- Image and media caching for improved performance
+
+**Network Permissions:**
+- Internet access for core app functionality and data synchronization
+- Network connectivity monitoring for offline capability detection
+- Real-time data synchronization with our servers
+- Background data access for notification delivery
+
+**Device Information Access:**
+- Device model and operating system information for compatibility optimization
+- App version and update status for support and troubleshooting purposes
+- Device timezone information for accurate appointment scheduling
+- Hardware capabilities assessment for feature availability
+
+### 9.5 Apple Sign-In Specific Terms
+**Apple Privacy Compliance:**
+- Full compliance with Apple's Sign-In requirements and privacy standards
+- Respect for user privacy preferences including "Hide My Email" feature
+- Consistent user identity management regardless of Apple privacy settings
+- No tracking or data collection beyond what's necessary for app functionality
+
+**Apple Service Dependencies:**
+- Apple Sign-In functionality requires active Apple ID services and internet connectivity
+- User identity verification through Apple's secure authentication systems
+- Compliance with Apple's terms of service for Sign-In integration
+- Automatic handling of Apple privacy preference changes without user intervention
+
+**Apple Privacy Features:**
+- Support for Apple's private relay email system (@privaterelay.appleid.com)
+- UID-based identity management to handle privacy preference changes
+- Seamless experience regardless of email sharing preferences
+- Integration with Apple's privacy-first authentication architecture
 
 ## 10. Disclaimers and Limitations
 
@@ -185,15 +283,38 @@ We may terminate your account if you:
 - Engage in fraudulent activity
 - Abuse our services or staff
 
-### 12.3 Account Security Monitoring
-We implement real-time monitoring to:
-- Detect unauthorized access attempts
-- Automatically log out compromised accounts
-- Monitor for suspicious activity patterns
-- Enforce account restrictions when necessary
-- Maintain audit trails for security purposes
+### 12.3 Enhanced Account Security Monitoring
+We implement comprehensive real-time security monitoring to protect your account:
 
-This monitoring is essential for protecting your account and personal information.
+**Real-Time Monitoring Systems:**
+- Continuous monitoring of account access patterns and login attempts
+- Automatic detection of suspicious activity or unauthorized access attempts
+- Real-time logging of all account modifications and administrative actions
+- Comprehensive audit trails for security and compliance purposes
+- Geographic and device-based access pattern analysis
+
+**Automated Security Responses:**
+- Automatic logout of compromised or expired authentication sessions
+- Real-time blocking of suspicious login attempts or unusual account access
+- Automated notification of security events to account holders
+- Emergency account restrictions for suspected security breaches
+- Immediate session termination for detected security threats
+
+**Security Data Logging:**
+- All security events are logged with timestamps and device information
+- Failed login attempts and authentication errors are systematically recorded
+- Account modification history is maintained for audit and compliance purposes
+- Security logs may be retained longer than other data for protection purposes
+- Comprehensive monitoring of administrative actions and system access
+
+**Proactive Security Measures:**
+- Regular security assessments and vulnerability monitoring
+- Automatic detection of unusual usage patterns or account behavior
+- Real-time alerts for potential security incidents or policy violations
+- Continuous monitoring of authentication token validity and session security
+- Advanced threat detection and prevention systems
+
+This comprehensive monitoring is essential for protecting your account, personal information, and maintaining the security integrity of our platform.
 
 ## 13. Governing Law and Disputes
 
